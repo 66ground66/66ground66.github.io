@@ -1,0 +1,193 @@
+<title>Matvey Chaley — CV</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F1F2F4; --panel:#FFFFFF; --ink:#14161C; --ink-soft:#4A4F5C; --ink-faint:#83889A;
+  --line:#DCDEE4; --accent:#0E86B8; --accent-soft:#E4F5FC; --dark:#101319;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ground:#0B0D12; --panel:#141821; --ink:#EDEFF4; --ink-soft:#A7ACBA; --ink-faint:#767C8D;
+  --line:#242936; --accent:#3BCFFF; --accent-soft:#10222B; --dark:#141821;
+}}
+:root[data-theme="dark"]{
+  --ground:#0B0D12; --panel:#141821; --ink:#EDEFF4; --ink-soft:#A7ACBA; --ink-faint:#767C8D;
+  --line:#242936; --accent:#3BCFFF; --accent-soft:#10222B; --dark:#141821;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.62;
+  -webkit-font-smoothing:antialiased}
+.w{max-width:1200px;margin:0 auto;padding:0 40px}
+.narrow{max-width:660px}
+h1,h2,h3,.mono,nav,figcaption .n{font-family:Archivo,"Helvetica Neue",sans-serif}
+.mono,.eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(40px,6.6vw,76px);line-height:1;letter-spacing:-.03em;font-weight:700;margin:0 0 24px;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.06;letter-spacing:-.025em;font-weight:600;margin:0 0 14px;text-wrap:balance}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px}
+p{margin:0 0 16px;color:var(--ink-soft)}
+strong{color:var(--ink);font-weight:600}
+a{color:var(--accent)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 86%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+nav b{font-size:13.5px;letter-spacing:-.01em}
+nav .links{display:flex;gap:24px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  font-family:"JetBrains Mono",monospace;color:var(--ink-faint)}
+nav a{color:inherit;text-decoration:none;padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus-visible{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{padding:132px 0 88px;border-bottom:1px solid var(--line)}
+.hero .lede{font-size:21px;line-height:1.55;color:var(--ink-soft);max-width:48ch;margin-bottom:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;
+  font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-faint)}
+.meta span{border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+.rule{display:grid;grid-template-columns:auto 1fr;gap:0 20px}
+.rule .k{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--accent);padding-top:5px}
+.rule .v{border-left:1px solid var(--line);padding:0 0 28px 22px}
+.rule .v:last-child{padding-bottom:0}
+
+/* case head */
+.casehead{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:20px 28px;margin:32px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.casehead span{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;
+  letter-spacing:.06em;color:var(--ink);line-height:1.45}
+.casehead span::before{content:attr(data-k);display:block;font-size:9.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-faint);margin-bottom:5px}
+
+/* figures */
+figure{margin:56px 0 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);
+  background:var(--dark);box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 44px -22px rgba(0,0,0,.34)}
+figcaption{margin-top:16px;font-size:14.5px;line-height:1.6;color:var(--ink-soft);max-width:64ch}
+figcaption .n{display:block;font-family:"JetBrains Mono",monospace;font-size:10px;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
+@media (min-width:1000px){
+  figure:not(.pair figure){display:grid;grid-template-columns:minmax(0,1fr) 262px;
+    gap:0 36px;align-items:start}
+  figure:not(.pair figure) figcaption{margin-top:0;padding-left:22px;
+    border-left:1px solid var(--line);max-width:none;font-size:14px;position:sticky;top:96px}
+}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:36px;margin-top:56px}
+.pair figure{margin:0}
+
+section:last-of-type{border-bottom:none;padding-bottom:120px}
+
+/* cv page */
+.cvhead{padding:112px 0 56px;border-bottom:1px solid var(--line)}
+.cvhead .lede{font-size:19px;line-height:1.55;color:var(--ink-soft);max-width:60ch;margin-bottom:0}
+.cvsec{padding:56px 0;border-bottom:1px solid var(--line)}
+.cvsec:last-of-type{border-bottom:none;padding-bottom:120px}
+.job{display:grid;grid-template-columns:210px minmax(0,1fr);gap:0 40px;margin-bottom:44px}
+.job:last-child{margin-bottom:0}
+.job .when{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.06em;
+  color:var(--ink-faint);line-height:1.7;padding-top:6px}
+.job .when b{display:block;color:var(--accent);font-weight:500;margin-bottom:4px}
+.job h3{margin-bottom:3px;font-size:19px}
+.job .org{font-size:14px;color:var(--ink-faint);margin:0 0 14px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin-bottom:7px;color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+.job li::marker{color:var(--ink-faint)}
+.kv{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px 40px;align-items:baseline;max-width:1000px}
+.kv dt{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-faint)}
+.kv dd{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+@media (max-width:760px){
+  .job{grid-template-columns:1fr;gap:8px}
+  .job .when{padding-top:0}
+  .kv{grid-template-columns:1fr;gap:4px 0}
+  .kv dd{margin-bottom:14px}
+}
+</style>
+
+<nav><div class="w">
+  <b>Matvey Chaley</b>
+  <div class="links">
+    <a href="index.html">Work</a>
+    <a href="cv.html">CV</a>
+  </div>
+</div></nav>
+
+<header class="cvhead"><div class="w">
+  <p class="eyebrow">Curriculum Vitae</p>
+  <h1>Matvey Chaley</h1>
+  <p class="lede">Product &amp; UX designer, 5+ years on complex B2B platforms — multi-role, multi-tenant and data-dense. Two production platforms shipped as the only designer on the product. Works inside engineering teams, from a Jira ticket or a running product through to annotated production specs.</p>
+  <div class="meta">
+    <span>Berlin / Warsaw</span><span>Remote (CET)</span><span>Open to roles &amp; contract</span>
+  </div>
+</div></header>
+
+<section class="cvsec"><div class="w">
+  <p class="eyebrow">Experience</p>
+  <div class="job">
+    <div class="when"><b>2025 — now</b>Remote</div>
+    <div>
+      <h3>Founding Product Designer</h3>
+      <p class="org">MathDatos — multi-tenant B2B analytics SaaS, Latin America</p>
+      <ul>
+      <li>Sole designer across the full product surface: authentication, multi-tenant management, subscriptions, payments, data pipelines and a 12-module analytics engine.</li>
+      <li>Designed one information architecture that reconfigures for three organisational models — private company, business group, head office with branches — each with its own navigation and permission structure, across 6 user roles.</li>
+      <li>Built the design system from scratch: component architecture, tokens, and a repeatable analytics container (filters → visualisation → table) adapted per analytical question.</li>
+      <li>Translated demand forecasting, RFV segmentation, weighted revenue attribution and financial-ratio analysis into interfaces built with engineering and data science.</li>
+      <li>Covered the states enterprise software breaks on: incomplete data, missing permissions, failed and expiring payments, multi-year comparison.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>2023 — 2024</b>Remote</div>
+    <div>
+      <h3>Lead UI/UX Designer</h3>
+      <p class="org">Nvicta AI — real-time drilling analytics, oil &amp; gas</p>
+      <ul>
+      <li>Joined a platform already live with customers whose interface was unstyled — browser-default controls and charts on a bare page — and redesigned it module by module as assigned by the CEO and product manager.</li>
+      <li>Designed dark-first UI for dimly lit control rooms and 12-hour shifts: configurable gauge clusters fixed across every module, depth and directional plots, dual-panel analysis pairing table and chart.</li>
+      <li>Designed the AI recommendation flow — depth-stamped alerts, supporting evidence, and a multi-step modal for the operator to accept, edit or override, with the scope of each decision made explicit.</li>
+      <li>Built and maintained a 72-component design system: gauges, filter systems, data tables, dropdown variants, navigation.</li>
+      <li>Delivered production specs with field-level states annotated in place for engineering handoff.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>2022 — now</b>Remote</div>
+    <div>
+      <h3>Product Designer — Independent</h3>
+      <p class="org">Contract</p>
+      <ul>
+      <li>Contract work on B2B interfaces, design systems and marketing sites, between and alongside the roles above.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when"><b>2020 — 2022</b>US</div>
+    <div>
+      <h3>Assistant to the Founder &amp; Head of Design</h3>
+      <p class="org">CorpGlory Inc. — real-time monitoring and data visualisation software</p>
+      <ul>
+      <li>Two years alongside the founder, across customer relationships and support, sales, hiring and team growth, internal communication and marketing — how the company made money, and how a decision travelled from a sales call to a backlog.</li>
+      <li>Led design across the company’s products — dashboards, alerting and performance monitoring — which were built in the open, as open source with engineers as users.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="cvsec"><div class="w">
+  <p class="eyebrow">Skills</p>
+  <dl class="kv">
+    <dt>Design</dt><dd>Product strategy · UX architecture · design systems · interaction design · data visualisation · dashboard design · role-based experience design · multi-step workflow design · state coverage · engineering handoff</dd>
+    <dt>AI / LLM</dt><dd>Prompt engineering for design workflows · LLM-assisted UI generation · prototyping to validate a concept · designing for model output — recommendation, evidence, and human accept / edit / override</dd>
+    <dt>Tools</dt><dd>Figma · Sketch · Miro · Figma Make · Claude · Gemini · Lovable · Jira · Notion · Slack · MS Teams</dd>
+    <dt>Domains</dt><dd>Financial analytics · corporate finance · commercial performance · demand forecasting · supply chain · customer segmentation · industrial monitoring · oil &amp; gas operations · real-time operational systems</dd>
+  </dl>
+</div></section>
+
+<section class="cvsec"><div class="w">
+  <p class="eyebrow">Background</p>
+  <p style="max-width:66ch">Studied International Law. Originally from Belarus, based in Berlin. Founder of Gateless Gate Radio, an electronic music curation and broadcasting project; earlier internships in architecture and interior design at Rooms Studio and MUA Architects.</p>
+</div></section>

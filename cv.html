@@ -565,6 +565,24 @@ em,i{font-style:normal}
 .rail .foot .themebtn:after{content:'';box-sizing:border-box;flex:none;margin-left:auto;width:28px;height:16px;border-radius:20px;background:radial-gradient(circle at 8px 8px,#fff 5.5px,transparent 6px) #747982}
 .rail .foot .themebtn[aria-checked=true]:after{background:radial-gradient(circle at 20px 8px,#13161c 5.5px,transparent 6px) var(--accent)}
 @media(max-width:720px){.hero,.hero.cvintro{padding:30px 0}.actions .secondary,.actions .download{min-height:40px;padding-inline:10px}.main p:not(.eyebrow),.main .job li{font-size:15px}}
+
+/* Project index */
+:root{--ground:#fcfcfc;--line:#e1e3e6;--hover:#f1f2f4;--active:#edf1fa}
+.rail nav a,.rail nav a.on{border-radius:7px}
+.actions .secondary,.actions .download,.jump a,.pgfoot .cvbtn{border-radius:8px}
+.actions .secondary{background:transparent}
+.actions .secondary:hover{background:var(--hover)}
+.index h4,.sechead .k{font-weight:500;letter-spacing:-.01em}
+.cards .card,.casecards .card,.card:hover{background:transparent;border:none;box-shadow:none;border-radius:0;transform:none;overflow:visible;text-decoration:none}
+.card .thumb{border-radius:9px;outline:1px solid rgba(128,133,145,.24);outline-offset:-1px;border:0}
+.card .body{display:grid;grid-template-columns:1fr auto;align-content:start;align-items:baseline;gap:6px 12px;padding:14px 0 0}
+.card .n{grid-column:1/-1;letter-spacing:0;font-size:12px}
+.card h3{grid-column:1;grid-row:2;font-weight:500;line-height:1.25;font-size:18px;margin:0}
+.card .go{grid-row:2;grid-column:2;font-size:12px;line-height:1.5;letter-spacing:0;text-transform:none;padding:0;margin:0;white-space:nowrap;color:var(--ink-soft)}
+.card p{grid-row:3;grid-column:1/-1;max-width:52ch;color:var(--ink-soft)}
+.card:is(:hover,:focus-visible) .go{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.card:is(:hover,:focus-visible) .thumb{outline-color:var(--accent)}
+@media(max-width:720px){.cards,.casecards{row-gap:32px}.card .body{padding-top:12px}}
 </style>
 </head>
 <body id="start">

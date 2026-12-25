@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Matvey Chaley, product designer with 5+ years in B2B SaaS, financial analytics, data visualisation and real-time industrial software.">
+<meta name="description" content="Matvey Chaley — Product and UX designer with 5+ years in web apps, B2B software, e-commerce and data visualisation. Rapid app prototyping with Claude and ChatGPT.">
 <title>Matvey Chaley — CV</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
@@ -406,9 +406,96 @@ html{scroll-padding-top:68px}
 @media(max-width:380px){.topbar{padding:0 10px}.topbar .in .brand{font-size:12px}.mobilelinks a{margin-left:7px}.mobiletheme{margin-left:7px;padding:0 6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.jump,.actions .secondary,.bookline,.backlink{display:none}}
+
+/* Product design and prototyping */
+:root{--accent:#2547ba;--accent-soft:#e8edff}
+:root[data-theme="dark"]{--accent:#aabfff;--accent-soft:#19264a}
+@media(min-width:1080px){
+ .shell{grid-template-columns:clamp(195px,16vw,225px) minmax(0,1fr);gap:clamp(32px,4vw,62px);padding-inline:3.6vw}
+ .casebar{margin-inline:0;padding-inline:0}
+}
+.rail .what{font-size:15px}
+.rail nav a{letter-spacing:.045em;font-size:12px}
+.rail .cvlink{margin-top:22px}
+.rail .who{letter-spacing:-.03em}
+.rail nav a.on{box-shadow:none;padding-left:0}
+.rail nav a.on .num{font-weight:bold}
+.hero.studio{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,38%);gap:clamp(24px,3vw,54px);align-items:center;padding:46px 0}
+.studio h1{font-size:clamp(38px,4.2vw,64px);letter-spacing:-.045em;line-height:1.04;margin-bottom:20px;max-width:17ch}
+.studio h1 span{color:var(--accent)}
+.hero .lede{font-size:clamp(17px,1.42vw,20px);line-height:1.5}
+.hero .lede strong{font:600 .94em Archivo,sans-serif}
+.studio .eyebrow,.cvintro .eyebrow{font-size:11px;letter-spacing:.08em;margin-bottom:16px}
+.studio .actions{margin-top:22px;gap:8px 18px}
+.studio .actions .download{border-color:var(--ink);border-radius:8px}
+.studio .actions .download:hover{background:var(--accent);border-color:var(--accent);text-decoration:none}
+.studio .actions .download:hover{color:var(--ground)}
+.files{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px}
+.files a{font:500 13px Archivo,sans-serif;color:var(--ink-soft);padding:11px 0;text-decoration:none}
+.files a:hover{text-decoration:underline;color:var(--accent)}
+.maker{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px -20px #11193645;font:500 14px/1.35 Archivo,sans-serif}
+.maker-head,.tools-row,.palette,.maker-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.maker-head{padding:14px 16px}
+.maker-head small{color:var(--accent);font:500 10px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+.artboard{display:grid;place-items:center;padding:18px;background:radial-gradient(var(--line) 1px,transparent 1px) 0 0/14px 14px,var(--ground);border-block:1px solid var(--line)}
+.artboard svg{display:block;width:auto;height:clamp(190px,17vw,248px);max-width:100%;filter:drop-shadow(0 5px 5px #0e162a30)}
+.panel-tools{padding:12px 14px}
+.maker input{min-width:0;width:100%;background:var(--ground);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:8px 10px;font:500 16px Archivo,sans-serif}
+.maker label{font-size:13px;color:var(--ink-soft);margin-right:6px}
+.maker button,.maker a{font:500 13px Archivo,sans-serif;cursor:pointer;border:none;background:none;color:var(--ink);padding:0;min-height:44px}
+.maker .shuffle{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:0 10px;white-space:nowrap;min-height:38px}
+.maker-foot{margin:5px 0 -6px}
+.maker-foot a{display:flex;align-items:center;color:var(--accent);text-underline-offset:3px;white-space:nowrap}
+.palette{gap:0;margin-left:-7px}
+.palette button{width:37px;display:grid;place-items:center}
+.palette button:before{content:"";width:21px;height:21px;border-radius:50%;background:var(--swatch);border:1px solid #ffffff44}
+.palette button[aria-pressed=true]:before{outline:2px solid var(--ink);outline-offset:3px}
+.index h4{display:flex;align-items:center;gap:18px;font:600 21px Archivo,sans-serif;letter-spacing:-.025em;text-transform:none;color:var(--ink);margin:0 0 18px}
+.index h4:after{content:"";flex:1;height:1px;background:var(--line)}
+.card h3{font-size:23px}
+.card .go{font:500 14px Archivo,sans-serif;letter-spacing:0;text-transform:none}
+.card p{font-size:16px;line-height:1.45}
+.card .n,.rail .foot{font-size:11px}
+.card .body{padding:20px}
+.card .thumb{aspect-ratio:1.96}
+.rail nav a .cnt{display:none}
+.case .intro,.prose .body{max-width:65ch}
+.stepgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 18px}
+.stepgrid article{border-top:2px solid var(--accent);padding:16px 0 0}
+.stepgrid h3{margin:0 0 9px;font-size:19px}
+.stepgrid p{font-size:16px;line-height:1.48}
+.skip{position:fixed;top:-150px;left:12px;z-index:150;background:var(--panel);padding:12px}
+.skip:focus{top:12px}
+@media(max-width:900px){
+ .hero.studio{gap:24px;padding-top:32px}
+ .studio h1{font-size:38px}
+ .stepgrid{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:750px){
+ .hero.studio{display:flex;flex-direction:column;align-items:stretch;padding:32px 0}
+ .studio h1{font-size:clamp(35px,8.6vw,48px);max-width:19ch;margin-bottom:15px}
+ .studio .actions{margin-top:15px}
+ .maker{width:100%;max-width:490px;align-self:center}
+ .artboard svg{height:185px}
+ .maker-head{padding:11px 14px}
+ .mobilelinks a[href="#ai"]{display:inline-flex}
+ .case,.prose,.cvsec{padding-block:36px}
+ .booklist strong{font-size:16px}
+}
+@media(max-width:380px){
+ .palette button{width:32px}
+ .maker-foot a{font-size:12px}
+ .maker label{margin-right:0}
+ .maker .shuffle{padding-inline:6px}
+ .panel-tools{padding-inline:10px}
+ .studio .actions{gap:4px 12px}
+ .studio .actions a{font-size:13px}
+}
+@media print{.maker,.files,.skip{display:none}.hero.studio{display:block}}
 </style>
 </head>
 <body id="start">
+<a class="skip" href="#experience">Skip to experience</a>
 
 <div class="topbar"><div class="in"><a class="brand" href="./">Matvey Chaley</a>
  <nav class="mobilelinks" aria-label="Quick links"><a href="./">Work</a><a href="#skills">Skills</a><a href="Matvey-Chaley-CV.pdf" download>PDF ↓</a><button type="button" class="mobiletheme" aria-label="Switch colour theme">Theme</button></nav></div></div>
@@ -417,7 +504,7 @@ html{scroll-padding-top:68px}
 <aside class="rail">
   <div>
     <a class="who" href="./">Matvey Chaley</a>
-    <div class="what">Product &amp; UX designer.<br>Data-dense B2B platforms.</div>
+    <div class="what">Product &amp; UX designer<br>AI-assisted prototyping</div>
     <nav id="rail">
       <a href="#experience"><span class="num">01</span> Experience</a>
       <a href="#selected"><span class="num">02</span> Selected work</a><a href="#skills"><span class="num">03</span> Skills</a>
@@ -431,9 +518,10 @@ html{scroll-padding-top:68px}
 <main class="main">
 <header class="hero cvintro">
   <p class="eyebrow">Matvey Chaley · Berlin / Warsaw · Remote CET</p>
-  <h1>Product Designer · B2B SaaS</h1>
-  <p class="lede">5+ years designing analytics dashboards and real-time monitoring software. I work with product managers, engineers and data scientists to turn forecasts, sensor readings and business rules into tools for operators and commercial teams.</p>
+  <h1>Product Design &amp; AI Prototyping</h1>
+  <p class="lede">I’ve spent 5+ years designing web apps, e-commerce experiences and complex B2B software. I use Claude and ChatGPT to build working prototypes quickly, test ideas with teams and refine the details in Figma.</p>
   <div class="actions">
+    <a class="secondary" href="./#prototype">Try a prototype ↗</a>
     <a class="download" href="Matvey-Chaley-CV.pdf" download>CV (PDF) ↓</a>
     <a class="secondary" href="Matvey-Chaley-Portfolio.pdf" download>Portfolio (PDF) ↓</a>
     <a href="mailto:mattchaley@gmail.com">mattchaley@gmail.com</a>
@@ -529,10 +617,10 @@ html{scroll-padding-top:68px}
       <span>Role-based UX</span><span>Multi-step workflows</span><span>State coverage</span>
       <span>Engineering handoff</span></div></div>
     <div class="skillbox"><h4>AI / LLM</h4><div class="chips">
-      <span>Prompt engineering</span><span>LLM-assisted UI generation</span><span>Prototyping to validate</span>
+      <span>Rapid app prototyping</span><span>AI-assisted coding</span><span>Interaction testing</span>
       <span>Designing for model output</span><span>Accept / edit / override flows</span></div></div>
     <div class="skillbox"><h4>Tools</h4><div class="chips">
-      <span>Figma</span><span>Sketch</span><span>Miro</span><span>Figma Make</span><span>Claude</span>
+      <span>Figma</span><span>Miro</span><span>Figma Make</span><span>Claude</span><span>ChatGPT</span>
       <span>Gemini</span><span>Lovable</span><span>Jira</span><span>Notion</span><span>Slack</span>
       <span>MS Teams</span></div></div>
     <div class="skillbox"><h4>Domains</h4><div class="chips">

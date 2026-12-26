@@ -666,14 +666,46 @@ em,i{font-style:normal}
  }
 }
 </style>
+
+<style>
+.shell{display:block;max-width:none}
+.main,.mast-inner{width:100%;max-width:1208px;margin-inline:auto;padding-inline:clamp(20px,4.6vw,72px)}
+.mast{position:sticky;top:0;z-index:45;background:var(--ground);border-bottom:1px solid var(--line-soft);font:400 13px/1.3 var(--ui)}
+.mast-inner,.mast nav,.mast .tools,.mast a,.mast button{display:flex;align-items:center}
+.mast-inner{height:48px;gap:clamp(16px,3vw,48px)}
+.mast nav{flex:1;justify-content:space-between}
+.mast a,.mast button{color:var(--ink);font:inherit;text-decoration:none;letter-spacing:-.01em;white-space:nowrap;justify-content:center;height:40px;padding:0 6px;margin:0;border:0;background:none;cursor:pointer}
+.mast button,.mast .brand{width:36px;min-width:36px;border-radius:6px}
+.mast .brand{margin-left:-7px}
+.mast .enso{width:22px;height:22px;color:inherit}
+.mast .ico{width:16px;height:16px}
+.mast .tools{margin-right:-9px}
+.mast .copy.done{width:52px}
+.mast .brand:hover{color:var(--accent)}.mast a.on,.mast a:hover,.mast button:hover,.mast a:focus-visible{color:var(--accent)}
+.mast a:not(.brand):hover{text-decoration:underline;text-underline-offset:5px}
+.mast button:hover{background:var(--active)}
+.mast .menu-toggle{display:none}
+.mast .menu-toggle[aria-expanded=true] path{d:path("M5 5L15 15M5 15L15 5")}
+.cover{min-height:calc(100svh - 49px);justify-content:flex-end}
+.hero#top{padding-top:clamp(34px,4vw,58px)}
+html{scroll-padding-top:56px}
+@media(max-width:900px){
+ .mast .menu-toggle{display:flex}
+ .mast .tools{margin-left:auto}
+ .mast nav{display:none;position:absolute;inset:100% 0 auto;background:var(--ground);padding:10px clamp(20px,4.6vw,72px) 20px;max-height:calc(100dvh - 49px);overflow:auto;border-bottom:1px solid var(--line)}
+ .mast.open nav{display:block}
+ .mast nav a{justify-content:flex-start;padding:0;height:44px;font-size:16px}
+ .mast-inner{gap:4px}
+}
+@media(max-width:420px){.mast button{width:32px;min-width:32px}.mast a{padding:0 4px}}
+@media print{.mast{display:none}}
+</style>
 </head>
 <body id="start">
 <a class="skip" href="#experience">Skip to experience</a>
 
-<div class="cover" id="top"><video muted loop playsinline preload="none" poster="v3/dusk.jpg" aria-hidden="true" src="v3/dusk.mp4"></video>
-<header><nav><a href="./">← Portfolio</a></nav>
-<svg class="enso" width="36" height="36" viewBox="0 0 100 100" aria-hidden="true" fill="currentColor"><path d="M75 16C50 -2 9 14 8 49C6 75 28 94 52 93C79 92 96 69 92 44C91 37 88 30 83 25C80 22 75 26 78 30C93 52 81 83 53 85C30 87 13 70 13 49C13 20 47 1 75 16Z"/></svg>
-<a href="Matvey-Chaley-CV.pdf" download>CV PDF ↓</a></header>
+<header class="mast"><div class="mast-inner"><a class="brand" href="./" aria-label="Portfolio home"><svg class="enso" width="36" height="36" viewBox="0 0 100 100" aria-hidden="true" fill="currentColor"><path d="M75 16C50 -2 9 14 8 49C6 75 28 94 52 93C79 92 96 69 92 44C91 37 88 30 83 25C80 22 75 26 78 30C93 52 81 83 53 85C30 87 13 70 13 49C13 20 47 1 75 16Z"/></svg></a><nav id="rail" aria-label="Portfolio"><a href="./">Portfolio</a><a href="#experience">Experience</a><a href="#selected">Selected work</a><a href="#skills">Skills</a><a href="#background">Background</a></nav><div class="tools"><a href="Matvey-Chaley-CV.pdf" download>CV PDF ↓</a><a href="mailto:mattchaley@gmail.com">Email me</a><button type="button" class="copy" aria-label="Copy email address"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="11" rx="2"/><path d="M4.5 13H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v.5"/></svg></button><button type="button" class="themebtn" id="theme" aria-label="Switch to dark mode"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button><button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="rail" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7H18M2 13H18"/></svg></button></div></div></header><div class="cover" id="top"><video muted loop playsinline preload="none" poster="v3/dusk.jpg" aria-hidden="true" src="v3/dusk.mp4"></video>
+
 <div class="cvlead"><div><h1>Product &amp; UX designer with 5+ years designing dashboards, data visualisations and complex B2B software.</h1><nav><a href="#experience">Experience ↓</a><a href="mailto:mattchaley@gmail.com">Email me ↗</a></nav></div>
 <button hidden aria-label="Play background video"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1v14l11-7z"/></svg></button></div>
 </div><script>(()=>{const cover=document.querySelector(".cover");
@@ -695,16 +727,7 @@ if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
 }).observe(cover)
 b.addEventListener('click',()=>{active=!v.paused})
 if(!m.matches)play()
-})()</script><div class="topbar"><div class="in"><a class="brand" href="./" aria-label="Portfolio home"><svg class="enso" width="36" height="36" viewBox="0 0 100 100" aria-hidden="true" fill="currentColor"><path d="M75 16C50 -2 9 14 8 49C6 75 28 94 52 93C79 92 96 69 92 44C91 37 88 30 83 25C80 22 75 26 78 30C93 52 81 83 53 85C30 87 13 70 13 49C13 20 47 1 75 16Z"/></svg></a>
- <nav class="mobilelinks" aria-label="Quick links"><a href="./">Work</a><a href="#skills">Skills</a><a href="Matvey-Chaley-CV.pdf" download>PDF ↓</a><button type="button" class="mobiletheme" aria-label="Switch to dark mode"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></nav></div></div>
-
-<div class="shell">
-<aside class="rail">
- <div>
- <nav id="rail" aria-label="Portfolio"><a href="./"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Portfolio</a><a href="#experience"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2ZM8 7V4h8v3M2 12h20m-10 0v3"/></svg>Experience</a><a href="#selected"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Selected work</a><a href="#skills"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16M7 4v6m10 4v6"/></svg>Skills</a><a href="#background"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0"/></svg>Background</a></nav></div>
- <div class="foot"><div class="contactRow"><a href="mailto:mattchaley@gmail.com"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM3 7l9 6 9-6"/></svg>Email me</a><button type="button" class="copy" aria-label="Copy email address"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="11" rx="2"/><path d="M4.5 13H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v.5"/></svg></button><button type="button" class="themebtn" id="theme" aria-label="Switch to dark mode"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></div>
- <div class="location"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Berlin / Warsaw · Remote</div></div>
-</aside>
+})()</script><div class="shell">
 
 <main class="main">
 
@@ -819,7 +842,7 @@ if(!m.matches)play()
   <p class="bg">I studied international law at MITSO International University in Minsk, interned at Rooms Studio and MUA Architects, and founded Gateless Gate Radio, an independent electronic music project.</p>
 </section>
 
-<div class="pgfoot">
+<div class="pgfoot"><span>Berlin / Warsaw · Remote</span>
   <span>Matvey Chaley</span>
   <a href="mailto:mattchaley@gmail.com">mattchaley@gmail.com</a><a href="#start">Back to top ↑</a>
   <span><a class="cvbtn" href="./">Selected work ↗</a></span>
@@ -871,8 +894,20 @@ if(!m.matches)play()
       reset=setTimeout(()=>{copy.innerHTML=symbol;copy.classList.remove('done');copy.setAttribute('aria-label','Copy email address')},2000);
     }catch{window.prompt('Copy email address',email)}
   });
- const mobileTheme = document.querySelector('.mobiletheme');
- const desktopTheme = document.getElementById('theme');
- mobileTheme.addEventListener('click',()=>desktopTheme.click());
- </script></body>
+ 
+ </script><script>
+(()=>{
+ const bar=document.querySelector('.mast'),btn=bar.querySelector('.menu-toggle')
+ function show(open){
+ bar.classList.toggle('open',open)
+ btn.setAttribute('aria-expanded',String(open))
+ btn.setAttribute('aria-label',open?'Close menu':'Open menu')
+ }
+ btn.onclick=()=>{const open=!bar.classList.contains('open');show(open);if(open)bar.querySelector('nav a').focus()}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){show(false);btn.focus()}})
+ document.addEventListener('click',e=>{if(!bar.contains(e.target)||e.target.closest('a'))show(false)})
+ document.addEventListener('focusin',e=>{if(!bar.contains(e.target))show(false)})
+ matchMedia('(max-width:900px)').onchange=()=>show(false)
+})()
+</script></body>
 </html>

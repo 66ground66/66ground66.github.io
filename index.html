@@ -644,6 +644,21 @@ em,i{font-style:normal}
  .rail nav{margin-top:44px}
 }
 </style>
+<style>
+@media screen and (min-width:1080px){
+ .shell{grid-template-columns:196px minmax(0,1fr)}
+ .rail{height:fit-content;max-height:100dvh;justify-content:flex-start;gap:20px;padding:0 6px 16px 16px}
+ .rail nav{margin-top:clamp(20px,7vh,62px);gap:1px}
+ .rail nav a,.rail nav a.on{min-height:34px;padding:6px 9px;gap:9px}
+ .rail .group{padding:13px 9px 3px}
+ .rail .foot:before{margin:0 8px 7px}
+ .rail .foot .contactRow a,.rail .foot .location{padding-left:9px}
+ .rail .foot .location{gap:7px;padding-block:2px;padding-right:0;min-height:28px;font-size:11.5px}
+ .rail .foot .copy,.rail .foot .themebtn{width:34px;min-width:34px;height:36px;min-height:36px;padding:0}
+ .rail .foot .copy.done{width:48px}
+ .rail a:focus-visible,.rail button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+}
+@media screen and (min-width:1080px){.main{max-width:1208px}}</style>
 </head>
 <body id="start">
 <a class="skip" href="#work">Skip to selected work</a>

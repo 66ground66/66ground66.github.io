@@ -635,7 +635,27 @@ em,i{font-style:normal}
 @media(min-width:1080px){body .topbar{display:none}}
 @media(max-width:600px){.cover .cvlead nav{gap:16px;font-size:14px}.cover button{position:absolute;bottom:0;right:0}.cover header>a{font-size:13px}}
 @media print{.cover{background:white;color:black;min-height:auto;display:block;padding:0}.cover video,.cover:before,.cover header,.cover nav,.cover button{display:none}.cover h1,.cover p{color:black}.cover h1{font-size:28pt}}
-</style></head>
+</style><style>
+@media screen and (min-width:1080px){
+ .shell{grid-template-columns:196px minmax(0,1fr)}
+ .rail{height:fit-content;max-height:100dvh;justify-content:flex-start;gap:20px;padding:0 6px 16px 16px}
+ .rail nav{margin-top:clamp(20px,7vh,62px);gap:1px}
+ .rail nav a,.rail nav a.on{min-height:34px;padding:6px 9px;gap:9px}
+ .rail .group{padding:13px 9px 3px}
+ .rail .foot:before{margin:0 8px 7px}
+ .rail .foot .contactRow a,.rail .foot .location{padding-left:9px}
+ .rail .foot .location{gap:7px;padding-block:2px;padding-right:0;min-height:28px;font-size:11.5px}
+ .rail .foot .copy,.rail .foot .themebtn{width:34px;min-width:34px;height:36px;min-height:36px;padding:0}
+ .rail .foot .copy.done{width:48px}
+ .rail a:focus-visible,.rail button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+}
+
+@media screen{
+ .cover{overflow:hidden}
+ .cover video{--soft:clamp(9px,1.15vw,20px);inset:calc(-3 * var(--soft));width:calc(100% + 6 * var(--soft));height:calc(100% + 6 * var(--soft));filter:blur(var(--soft)) saturate(.9) brightness(.93)}
+}
+</style>
+</head>
 <body id="start">
 <a class="skip" href="#experience">Skip to experience</a>
 
